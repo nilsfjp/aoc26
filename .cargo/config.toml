@@ -1,0 +1,5 @@
+[build]
+target = "wasm32-wasip3"
+
+[target.wasm32-wasip3]
+runner = "wasmtime run --dir ."
